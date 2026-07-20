@@ -30,10 +30,22 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-
+  flutter_localizations:
+    sdk: flutter
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
+  carousel_slider: ^5.1.2
+  url_launcher: ^6.3.2
+  smooth_page_indicator: ^2.0.1
+  dotted_line: ^3.2.3
+  input_quantity: ^2.6.0
+  dio: ^5.9.2
+  shared_preferences: ^2.5.5
+  provider: ^6.1.5+1
+  image_picker: ^1.2.3
+  file_picker: ^11.0.2
+  get: ^4.7.3
 
 dev_dependencies:
   flutter_test:
@@ -60,7 +72,19 @@ flutter:
    #To add assets to your application, add an assets section, like this:
   assets:
     - assets/image 4.png
-  #   - images/a_dot_ham.jpeg
+    - assets/b93eb7293153e1a82a4e0dc7d814955d2659648f.png
+    - assets/59b7e5af2db8bbe014c05d225e193e7f8472a6c4.png
+    - assets/41b077996ff6945e7d345b99220ab999fdcb21b9.png
+    - assets/41fd9add5a138c1b5d8fcae9066b2116920a3d08.png
+    - assets/758d7956a1c8f59a67e921882b71ad3429ba4a2b.png
+    - assets/9914549e-8403-4fbb-9b00-938454800f08.jpg
+    - assets/c954ba6d027b5c56b11a4b13f6e710a847f76bda.png
+    - assets/ef7165f536dd0569dde6a5b2abdb51bf2eda9a4e.png
+    - assets/bce1dfd3c742de403f8190661563739f6b7bb833.png
+    - assets/6276287353d6dc07a098f5c50a7c9a8d83056d6a.png
+    - assets/fc067c95e5d6c20a21543eba96d2a7fc4849ded9.jpg
+    - assets/photo_2026-05-20_16-28-51.jpg
+
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
